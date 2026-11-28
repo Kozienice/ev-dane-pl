@@ -1,5 +1,5 @@
 {
- "uruchomienie_utc": "2026-11-21T13:35:27Z",
+ "uruchomienie_utc": "2026-11-28T14:19:15Z",
  "wersja_skryptu": "europa_marki 0.1",
  "kraj": "NL",
  "zrodlo": "RDW Open Data",
@@ -30,19 +30,70 @@
    "z_cache": true
   },
   "2026-09": {
-   "blad": "GET https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=kenteken%2Cmerk&%24where=voertuigsoort%3D%27Personenauto%27+AND+datum_eerste_toelating_dt+%3E%3D+%272026-09-01T00%3A00%3A00%27+AND+datum_eerst nieudane po 4 próbach: <urlopen error [Errno -5] No address associated with hostname>",
-   "uzyto_cache": true
+   "okres": "2026-09",
+   "nowe_osobowe": 36087,
+   "bev": 19057,
+   "udzial_bev": 0.5281,
+   "bez_rekordu_paliwa": 0,
+   "suma_marek_rowna_bev": true,
+   "marka_nie_wieksza_niz_rynek": true,
+   "pokrycie_paliw_ok": true,
+   "zgodnosc": true
   },
   "2026-10": {
-   "blad": "GET https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=kenteken%2Cmerk&%24where=voertuigsoort%3D%27Personenauto%27+AND+datum_eerste_toelating_dt+%3E%3D+%272026-10-01T00%3A00%3A00%27+AND+datum_eerst nieudane po 4 próbach: <urlopen error [Errno -5] No address associated with hostname>",
-   "uzyto_cache": true
+   "okres": "2026-10",
+   "nowe_osobowe": 32705,
+   "bev": 18072,
+   "udzial_bev": 0.5526,
+   "bez_rekordu_paliwa": 0,
+   "suma_marek_rowna_bev": true,
+   "marka_nie_wieksza_niz_rynek": true,
+   "pokrycie_paliw_ok": true,
+   "zgodnosc": true
   }
  },
- "log": [],
+ "log": [
+  {
+   "zrodlo": "pojazdy",
+   "okres": "2026-09",
+   "offset": 0,
+   "http": 200,
+   "bajty": 1397774,
+   "wiersze": 36087
+  },
+  {
+   "zrodlo": "paliwa",
+   "paczka_od": 0,
+   "http": 200,
+   "bajty": 28184
+  },
+  {
+   "zrodlo": "pojazdy",
+   "okres": "2026-10",
+   "offset": 0,
+   "http": 200,
+   "bajty": 1271251,
+   "wiersze": 32705
+  },
+  {
+   "zrodlo": "paliwa",
+   "paczka_od": 0,
+   "http": 200,
+   "bajty": 25834
+  }
+ ],
  "pliki": [
   {
+   "plik": "data/europa/rdw_nl_bev_marki_2026-09.csv",
+   "sha256": "72128221447254e2a0be0e24ef516ddaea7ae4b15f53bb5066af6c2b8cffeb7a"
+  },
+  {
+   "plik": "data/europa/rdw_nl_bev_marki_2026-10.csv",
+   "sha256": "c7f8221dfe4b8e49044b0606fb2b1e2fdeb61987f386066b333cd310aad98626"
+  },
+  {
    "plik": "data/europa/rdw_nl_bev_marki_ytd_2026.csv",
-   "sha256": "645f5f2e65cd5a791bced6106009944deeb7bab5679ade6e48be3695390ad797"
+   "sha256": "34c087df4d48ca7aa76e6b555e09991ac5acd0c72f7c68f76ec64cfad9be370c"
   }
  ],
  "ytd": {
@@ -59,7 +110,7 @@
    "2026-09",
    "2026-10"
   ],
-  "bev_razem": 127661,
+  "bev_razem": 127663,
   "top10": [
    "KIA",
    "TESLA",

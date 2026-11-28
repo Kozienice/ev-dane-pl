@@ -1,11 +1,11 @@
 {
-  "uruchomienie_utc": "2026-11-21T13:32:55Z",
+  "uruchomienie_utc": "2026-11-28T14:18:44Z",
   "wersja_skryptu": "0.3",
   "zrodla": {
     "pzpm": {
       "GET https://www1.pzpm.org.pl/pl/Elektromobilnosc/eRejestracje": {
         "http": 200,
-        "bajty": 89861,
+        "bajty": 90094,
         "content_type": "text/html; charset=utf-8"
       },
       "pliki": [
@@ -13,9 +13,9 @@
           "plik": "data/raw/pzpm/indeks_eRejestracje.html",
           "url": "https://www1.pzpm.org.pl/pl/Elektromobilnosc/eRejestracje",
           "http": 200,
-          "bajty": 89861,
-          "sha256": "5843c2d815859e57293cab2543bf44acdc0ca6174e7f907fa04e731de677d16c",
-          "pobrano_utc": "2026-11-21T13:32:58Z"
+          "bajty": 90094,
+          "sha256": "df625da9998d964d3dc138ffb211a1c80cb865649c02a0fa03cfe44d5aa54b36",
+          "pobrano_utc": "2026-11-28T14:18:47Z"
         },
         {
           "plik": "data/raw/pzpm/2026-09_tabele.xlsx",
@@ -23,7 +23,7 @@
           "http": 200,
           "bajty": 209359,
           "sha256": "334394c8cfd7005016268ba26527e893746a1852d24540336418651462964d8a",
-          "pobrano_utc": "2026-11-21T13:33:00Z"
+          "pobrano_utc": "2026-11-28T14:18:49Z"
         },
         {
           "plik": "data/raw/pzpm/2026-09_informacja.pdf",
@@ -31,7 +31,7 @@
           "http": 200,
           "bajty": 242784,
           "sha256": "f541f04870798c1394e05ef107aa6d854caede89cebdc673b6b15c719bc107c3",
-          "pobrano_utc": "2026-11-21T13:33:01Z"
+          "pobrano_utc": "2026-11-28T14:18:50Z"
         },
         {
           "plik": "data/raw/pzpm/2026-10_tabele.xlsx",
@@ -39,7 +39,7 @@
           "http": 200,
           "bajty": 209519,
           "sha256": "b250e1e5507f9fee9b3936550b8a7fa7cfd52c7ab045c3dc235731e4840415f2",
-          "pobrano_utc": "2026-11-21T13:33:02Z"
+          "pobrano_utc": "2026-11-28T14:18:51Z"
         },
         {
           "plik": "data/raw/pzpm/2026-10_informacja.pdf",
@@ -47,7 +47,7 @@
           "http": 200,
           "bajty": 243052,
           "sha256": "c98bf7737c46d17834f39e02c74d7cb3c377d74cf69292776671d45b11b397b4",
-          "pobrano_utc": "2026-11-21T13:33:03Z"
+          "pobrano_utc": "2026-11-28T14:18:51Z"
         }
       ],
       "strony_miesieczne": {
@@ -64,7 +64,7 @@
       },
       "GET https://www1.pzpm.org.pl/pl/Elektromobilnosc/eRejestracje/WRZESIEN-20262": {
         "http": 200,
-        "bajty": 88885,
+        "bajty": 89118,
         "content_type": "text/html; charset=utf-8"
       },
       "pliki_2026-09": {
@@ -136,7 +136,7 @@
       },
       "GET https://www1.pzpm.org.pl/pl/Elektromobilnosc/eRejestracje/PAZDZIERNIK-2026": {
         "http": 200,
-        "bajty": 89861,
+        "bajty": 90094,
         "content_type": "text/html; charset=utf-8"
       },
       "pliki_2026-10": {
@@ -233,17 +233,17 @@
     "pzpm_soisd": {
       "GET https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE": {
         "http": 200,
-        "bajty": 90866,
+        "bajty": 91099,
         "content_type": "text/html; charset=utf-8"
       },
       "GET https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2025": {
         "http": 200,
-        "bajty": 90866,
+        "bajty": 91099,
         "content_type": "text/html; charset=utf-8"
       },
       "GET https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2026": {
         "http": 200,
-        "bajty": 90866,
+        "bajty": 91099,
         "content_type": "text/html; charset=utf-8"
       },
       "strony_miesieczne": {
@@ -260,7 +260,7 @@
       },
       "GET https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2026/Wrzesien-2026r3": {
         "http": 200,
-        "bajty": 90802,
+        "bajty": 91035,
         "content_type": "text/html; charset=utf-8"
       },
       "pliki_2026-09": [
@@ -278,7 +278,7 @@
           "http": 200,
           "bajty": 92922,
           "sha256": "04fcf7686647e1e1b9cd3997f79bcdda305dfaa8fcb0efbdd97420da4f9a79a8",
-          "pobrano_utc": "2026-11-21T13:33:14Z"
+          "pobrano_utc": "2026-11-28T14:19:02Z"
         },
         {
           "plik": "data/raw/pzpm_soisd/2026-10_SOiSD.xlsx",
@@ -286,7 +286,7 @@
           "http": 200,
           "bajty": 92762,
           "sha256": "7f9a943fff41ea5556a0e5d8f4db25b759e35a611514c114ea6f5ce4f77c4e8f",
-          "pobrano_utc": "2026-11-21T13:33:15Z"
+          "pobrano_utc": "2026-11-28T14:19:03Z"
         }
       ],
       "arkusze_2026-09_SOiSD": [
@@ -338,7 +338,7 @@
       },
       "GET https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2026/Pazdziernik-2026r": {
         "http": 200,
-        "bajty": 90866,
+        "bajty": 91099,
         "content_type": "text/html; charset=utf-8"
       },
       "pliki_2026-10": [
@@ -399,13 +399,26 @@
     },
     "cepik": {
       "GET https://api.cepik.gov.pl/slowniki": {
-        "blad": "ConnectTimeout: HTTPSConnectionPool(host='api.cepik.gov.pl', port=443): Max retries exceeded with url: /slowniki (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.cepik.gov.pl', port=443) at 0x70f93094a600>, 'Connection to api.cepik.gov.pl timed out. (connect timeout=60)'))"
+        "blad": "SSLError: HTTPSConnectionPool(host='api.cepik.gov.pl', port=443): Max retries exceeded with url: /slowniki (Caused by SSLError(SSLError(1, '[SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)')))"
       }
     },
     "orlen_charge": {
       "GET https://orlencharge.pl/cennik": {
-        "blad": "ReadTimeout: HTTPSConnectionPool(host='orlencharge.pl', port=443): Read timed out. (read timeout=60)"
-      }
+        "http": 200,
+        "bajty": 62850,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "pliki": [
+        {
+          "plik": "data/raw/orlen/cennik.html",
+          "url": "https://orlencharge.pl/cennik",
+          "http": 200,
+          "bajty": 62850,
+          "sha256": "acd218070bfedfa0ef1bb6d2dcd2fa28320cfcee9a6be6eecc05607bcc675a05",
+          "pobrano_utc": "2026-11-28T14:19:06Z"
+        }
+      ],
+      "fragmenty_z_cenami": 1
     }
   }
 }
