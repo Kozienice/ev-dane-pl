@@ -1,8 +1,13 @@
 {
-  "uruchomienie_utc": "2026-11-28T14:19:06Z",
+  "uruchomienie_utc": "2026-12-05T14:28:51Z",
   "wersja_skryptu": "europa-0.2",
   "zrodla": {
     "acea": {
+      "GET https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf": {
+        "http": 404,
+        "bajty": 100433,
+        "content_type": "text/html; charset=UTF-8"
+      },
       "GET https://www.acea.auto/files/Press_release_car_registrations_October_2026.pdf": {
         "http": 200,
         "bajty": 362420,
@@ -15,7 +20,7 @@
           "http": 200,
           "bajty": 362420,
           "sha256": "96b520fd2a2051f7973bd62dc92e83be99c25133335ea143bf960cecb9c9c70f",
-          "pobrano_utc": "2026-11-28T14:19:06Z"
+          "pobrano_utc": "2026-12-05T14:28:52Z"
         },
         {
           "plik": "data/europa/acea/acea_2026-09.pdf",
@@ -23,15 +28,7 @@
           "http": 200,
           "bajty": 356094,
           "sha256": "da39032b31a6588189b3604dbb7ca92975fe5fd908020720a020242be044f723",
-          "pobrano_utc": "2026-11-28T14:19:07Z"
-        },
-        {
-          "plik": "data/europa/acea/acea_2026-08.pdf",
-          "url": "https://www.acea.auto/files/Press_release_car_registrations_August_2026.pdf",
-          "http": 200,
-          "bajty": 331283,
-          "sha256": "a86d34d9ec3e0e428f995eaca742b05fb4d4e56343d0e203acb3602a103acba2",
-          "pobrano_utc": "2026-11-28T14:19:07Z"
+          "pobrano_utc": "2026-12-05T14:28:53Z"
         }
       ],
       "tekst_acea_2026-10": {
@@ -54,22 +51,23 @@
           "Poland 3,478 4,452 -21.9 4,958 3,357 +47.7 27,361 23,262 +17.6 2,058 1,516 +35.8 15,492 13,821 +12.1 3,007 3,445 -12.7 56,354 49,853 +13.0",
           "Poland 24,404 25,828 -5.5 41,497 21,965 +88.9 234,140 209,624 +11.7 12,670 12,464 +1.7 130,260 126,539 +2.9 27,526 31,488 -12.6 470,497 427,908 +10.0"
         ]
-      },
-      "GET https://www.acea.auto/files/Press_release_car_registrations_August_2026.pdf": {
-        "http": 200,
-        "bajty": 331283,
-        "content_type": "application/pdf"
-      },
-      "tekst_acea_2026-08": {
-        "strony": 6,
-        "tabele_csv": 0,
-        "linie_z_Poland": [
-          "Poland 2,189 3,306 -33.8 4,687 2,480 +89.0 22,377 21,134 +5.9 1,233 1,073 +14.9 12,842 11,800 +8.8 2,579 2,686 -4.0 45,907 42,479 +8.1",
-          "Poland 20,926 21,377 -2.1 36,568 18,605 +96.5 206,492 186,287 +10.8 10,613 10,948 -3.1 115,008 112,789 +2.0 24,536 28,049 -12.5 414,143 378,055 +9.5"
-        ]
       }
     },
     "kba": {
+      "GET https://www.kba.de/DE/Statistik/Fahrzeuge/Neuzulassungen/MonatlicheNeuzulassungen/monatl_neuzulassungen_node.html?yearFilter=2026&monthFilter=11_November": {
+        "http": 200,
+        "bajty": 328508,
+        "content_type": "text/html;charset=utf-8"
+      },
+      "linki_2026-11": {
+        "fz10": [],
+        "komunikaty": []
+      },
+      "GET https://www.kba.de/SharedDocs/Downloads/DE/Statistik/Fahrzeuge/FZ10/fz10_2026_11.xlsx?__blob=publicationFile": {
+        "http": 404,
+        "bajty": 305549,
+        "content_type": "text/html;charset=utf-8"
+      },
       "GET https://www.kba.de/DE/Statistik/Fahrzeuge/Neuzulassungen/MonatlicheNeuzulassungen/monatl_neuzulassungen_node.html?yearFilter=2026&monthFilter=10_Oktober": {
         "http": 200,
         "bajty": 328503,
@@ -91,7 +89,7 @@
           "http": 200,
           "bajty": 189631,
           "sha256": "2c39559bcd928cefb27204e1d20d689da58c3a5c8154bb71856ffdaebcc7bff0",
-          "pobrano_utc": "2026-11-28T14:19:11Z"
+          "pobrano_utc": "2026-12-05T14:28:58Z"
         },
         {
           "plik": "data/europa/kba/fz10_2026-09.xlsx",
@@ -99,15 +97,7 @@
           "http": 200,
           "bajty": 187353,
           "sha256": "bd5eb1f176fcf3d28a93d658a1937d0c97e21a62114b03541d0e51655be6947d",
-          "pobrano_utc": "2026-11-28T14:19:13Z"
-        },
-        {
-          "plik": "data/europa/kba/fz10_2026-08.xlsx",
-          "url": "https://www.kba.de/SharedDocs/Downloads/DE/Statistik/Fahrzeuge/FZ10/fz10_2026_08.xlsx?__blob=publicationFile",
-          "http": 200,
-          "bajty": 185785,
-          "sha256": "68e7fd80810b83bd0d8a5c8f857b3cbcda8b1e7333804634d9831edcfb1a45a9",
-          "pobrano_utc": "2026-11-28T14:19:15Z"
+          "pobrano_utc": "2026-12-05T14:29:00Z"
         }
       ],
       "arkusze_fz10_2026-10": [
@@ -184,57 +174,6 @@
         }
       ],
       "marki_2026-09": {
-        "XPENG": 2,
-        "BYD": 2,
-        "LEAPMOTOR": 2,
-        "MG": 2,
-        "OMODA": 2,
-        "JAECOO": 2,
-        "CHERY": 2,
-        "ZEEKR": 2,
-        "GEELY": 2,
-        "LYNK & CO": 2,
-        "NIO": 2,
-        "POLESTAR": 2,
-        "TESLA": 2
-      },
-      "GET https://www.kba.de/DE/Statistik/Fahrzeuge/Neuzulassungen/MonatlicheNeuzulassungen/monatl_neuzulassungen_node.html?yearFilter=2026&monthFilter=08_August": {
-        "http": 200,
-        "bajty": 328498,
-        "content_type": "text/html;charset=utf-8"
-      },
-      "linki_2026-08": {
-        "fz10": [],
-        "komunikaty": []
-      },
-      "GET https://www.kba.de/SharedDocs/Downloads/DE/Statistik/Fahrzeuge/FZ10/fz10_2026_08.xlsx?__blob=publicationFile": {
-        "http": 200,
-        "bajty": 185785,
-        "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;charset=UTF-8"
-      },
-      "arkusze_fz10_2026-08": [
-        {
-          "arkusz": "Deckblatt",
-          "wiersze": 16,
-          "plik": "data/europa/kba/fz10_2026-08/Deckblatt.csv"
-        },
-        {
-          "arkusz": "Impressum",
-          "wiersze": 26,
-          "plik": "data/europa/kba/fz10_2026-08/Impressum.csv"
-        },
-        {
-          "arkusz": "Inhaltsverzeichnis",
-          "wiersze": 28,
-          "plik": "data/europa/kba/fz10_2026-08/Inhaltsverzeichnis.csv"
-        },
-        {
-          "arkusz": "FZ 10.1",
-          "wiersze": 552,
-          "plik": "data/europa/kba/fz10_2026-08/FZ_10_1.csv"
-        }
-      ],
-      "marki_2026-08": {
         "XPENG": 2,
         "BYD": 2,
         "LEAPMOTOR": 2,

@@ -1,5 +1,5 @@
 {
-  "uruchomienie_utc": "2026-11-28T14:18:44Z",
+  "uruchomienie_utc": "2026-12-05T14:28:32Z",
   "wersja_skryptu": "0.3",
   "zrodla": {
     "pzpm": {
@@ -15,7 +15,7 @@
           "http": 200,
           "bajty": 90094,
           "sha256": "df625da9998d964d3dc138ffb211a1c80cb865649c02a0fa03cfe44d5aa54b36",
-          "pobrano_utc": "2026-11-28T14:18:47Z"
+          "pobrano_utc": "2026-12-05T14:28:34Z"
         },
         {
           "plik": "data/raw/pzpm/2026-09_tabele.xlsx",
@@ -23,7 +23,7 @@
           "http": 200,
           "bajty": 209359,
           "sha256": "334394c8cfd7005016268ba26527e893746a1852d24540336418651462964d8a",
-          "pobrano_utc": "2026-11-28T14:18:49Z"
+          "pobrano_utc": "2026-12-05T14:28:36Z"
         },
         {
           "plik": "data/raw/pzpm/2026-09_informacja.pdf",
@@ -31,7 +31,7 @@
           "http": 200,
           "bajty": 242784,
           "sha256": "f541f04870798c1394e05ef107aa6d854caede89cebdc673b6b15c719bc107c3",
-          "pobrano_utc": "2026-11-28T14:18:50Z"
+          "pobrano_utc": "2026-12-05T14:28:37Z"
         },
         {
           "plik": "data/raw/pzpm/2026-10_tabele.xlsx",
@@ -39,7 +39,7 @@
           "http": 200,
           "bajty": 209519,
           "sha256": "b250e1e5507f9fee9b3936550b8a7fa7cfd52c7ab045c3dc235731e4840415f2",
-          "pobrano_utc": "2026-11-28T14:18:51Z"
+          "pobrano_utc": "2026-12-05T14:28:38Z"
         },
         {
           "plik": "data/raw/pzpm/2026-10_informacja.pdf",
@@ -47,7 +47,7 @@
           "http": 200,
           "bajty": 243052,
           "sha256": "c98bf7737c46d17834f39e02c74d7cb3c377d74cf69292776671d45b11b397b4",
-          "pobrano_utc": "2026-11-28T14:18:51Z"
+          "pobrano_utc": "2026-12-05T14:28:38Z"
         }
       ],
       "strony_miesieczne": {
@@ -233,17 +233,17 @@
     "pzpm_soisd": {
       "GET https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE": {
         "http": 200,
-        "bajty": 91099,
+        "bajty": 91366,
         "content_type": "text/html; charset=utf-8"
       },
       "GET https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2025": {
         "http": 200,
-        "bajty": 91099,
+        "bajty": 91366,
         "content_type": "text/html; charset=utf-8"
       },
       "GET https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2026": {
         "http": 200,
-        "bajty": 91099,
+        "bajty": 91366,
         "content_type": "text/html; charset=utf-8"
       },
       "strony_miesieczne": {
@@ -256,89 +256,12 @@
         "2026-07": "https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2026/Lipiec-2026r2",
         "2026-08": "https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2026/Sierpien-2026r2",
         "2026-09": "https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2026/Wrzesien-2026r3",
-        "2026-10": "https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2026/Pazdziernik-2026r"
-      },
-      "GET https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2026/Wrzesien-2026r3": {
-        "http": 200,
-        "bajty": 91035,
-        "content_type": "text/html; charset=utf-8"
-      },
-      "pliki_2026-09": [
-        "https://www1.pzpm.org.pl/pl/content/download/22890/273974/file/PZPM_SOiSD_09_2026.xlsx"
-      ],
-      "GET https://www1.pzpm.org.pl/pl/content/download/22890/273974/file/PZPM_SOiSD_09_2026.xlsx": {
-        "http": 200,
-        "bajty": 92922,
-        "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
-      },
-      "pliki": [
-        {
-          "plik": "data/raw/pzpm_soisd/2026-09_SOiSD.xlsx",
-          "url": "https://www1.pzpm.org.pl/pl/content/download/22890/273974/file/PZPM_SOiSD_09_2026.xlsx",
-          "http": 200,
-          "bajty": 92922,
-          "sha256": "04fcf7686647e1e1b9cd3997f79bcdda305dfaa8fcb0efbdd97420da4f9a79a8",
-          "pobrano_utc": "2026-11-28T14:19:02Z"
-        },
-        {
-          "plik": "data/raw/pzpm_soisd/2026-10_SOiSD.xlsx",
-          "url": "https://www1.pzpm.org.pl/pl/content/download/22886/273940/file/PZPM_SOiSD_10_2026.xlsx",
-          "http": 200,
-          "bajty": 92762,
-          "sha256": "7f9a943fff41ea5556a0e5d8f4db25b759e35a611514c114ea6f5ce4f77c4e8f",
-          "pobrano_utc": "2026-11-28T14:19:03Z"
-        }
-      ],
-      "arkusze_2026-09_SOiSD": [
-        {
-          "arkusz": "Tabele zbiorcze i wykresy",
-          "wiersze": 28,
-          "plik": "data/csv/pzpm_soisd/2026-09/Tabele_zbiorcze_i_wykresy.csv"
-        },
-        {
-          "arkusz": "Samochody osobowe ",
-          "wiersze": 99,
-          "plik": "data/csv/pzpm_soisd/2026-09/Samochody_osobowe_.csv"
-        },
-        {
-          "arkusz": "Samochody osobowe INDYW",
-          "wiersze": 73,
-          "plik": "data/csv/pzpm_soisd/2026-09/Samochody_osobowe_INDYW.csv"
-        },
-        {
-          "arkusz": "Samochody osobowe REGON",
-          "wiersze": 73,
-          "plik": "data/csv/pzpm_soisd/2026-09/Samochody_osobowe_REGON.csv"
-        },
-        {
-          "arkusz": "Samochody dostawcze",
-          "wiersze": 81,
-          "plik": "data/csv/pzpm_soisd/2026-09/Samochody_dostawcze.csv"
-        },
-        {
-          "arkusz": "Samochody osobowe i dostawcze",
-          "wiersze": 35,
-          "plik": "data/csv/pzpm_soisd/2026-09/Samochody_osobowe_i_dostawcze.csv"
-        }
-      ],
-      "marki_2026-09": {
-        "XPENG": 2,
-        "BYD": 7,
-        "LEAPMOTOR": 2,
-        "MG": 15,
-        "OMODA": 7,
-        "JAECOO": 3,
-        "CHERY": 8,
-        "ZEEKR": 0,
-        "GEELY": 2,
-        "LYNK & CO": 0,
-        "NIO": 0,
-        "POLESTAR": 0,
-        "TESLA": 2
+        "2026-10": "https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2026/Pazdziernik-2026r",
+        "2026-11": "https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2026/Listopad-2026r"
       },
       "GET https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2026/Pazdziernik-2026r": {
         "http": 200,
-        "bajty": 91099,
+        "bajty": 91338,
         "content_type": "text/html; charset=utf-8"
       },
       "pliki_2026-10": [
@@ -349,6 +272,24 @@
         "bajty": 92762,
         "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
       },
+      "pliki": [
+        {
+          "plik": "data/raw/pzpm_soisd/2026-10_SOiSD.xlsx",
+          "url": "https://www1.pzpm.org.pl/pl/content/download/22886/273940/file/PZPM_SOiSD_10_2026.xlsx",
+          "http": 200,
+          "bajty": 92762,
+          "sha256": "7f9a943fff41ea5556a0e5d8f4db25b759e35a611514c114ea6f5ce4f77c4e8f",
+          "pobrano_utc": "2026-12-05T14:28:48Z"
+        },
+        {
+          "plik": "data/raw/pzpm_soisd/2026-11_SOiSD.xlsx",
+          "url": "https://www1.pzpm.org.pl/pl/content/download/20664/253160/file/PZPM_SOiSD_11_2026.xlsx",
+          "http": 200,
+          "bajty": 92739,
+          "sha256": "81bdb387beef8342e0bac538a8310604c20a0f22d3493982191a8bd6b7ce03a4",
+          "pobrano_utc": "2026-12-05T14:28:49Z"
+        }
+      ],
       "arkusze_2026-10_SOiSD": [
         {
           "arkusz": "Tabele zbiorcze i wykresy",
@@ -395,6 +336,66 @@
         "NIO": 0,
         "POLESTAR": 0,
         "TESLA": 1
+      },
+      "GET https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2026/Listopad-2026r": {
+        "http": 200,
+        "bajty": 91366,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "pliki_2026-11": [
+        "https://www1.pzpm.org.pl/pl/content/download/20664/253160/file/PZPM_SOiSD_11_2026.xlsx"
+      ],
+      "GET https://www1.pzpm.org.pl/pl/content/download/20664/253160/file/PZPM_SOiSD_11_2026.xlsx": {
+        "http": 200,
+        "bajty": 92739,
+        "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      },
+      "arkusze_2026-11_SOiSD": [
+        {
+          "arkusz": "Tabele zbiorcze i wykresy",
+          "wiersze": 28,
+          "plik": "data/csv/pzpm_soisd/2026-11/Tabele_zbiorcze_i_wykresy.csv"
+        },
+        {
+          "arkusz": "Samochody osobowe ",
+          "wiersze": 99,
+          "plik": "data/csv/pzpm_soisd/2026-11/Samochody_osobowe_.csv"
+        },
+        {
+          "arkusz": "Samochody osobowe INDYW",
+          "wiersze": 73,
+          "plik": "data/csv/pzpm_soisd/2026-11/Samochody_osobowe_INDYW.csv"
+        },
+        {
+          "arkusz": "Samochody osobowe REGON",
+          "wiersze": 73,
+          "plik": "data/csv/pzpm_soisd/2026-11/Samochody_osobowe_REGON.csv"
+        },
+        {
+          "arkusz": "Samochody dostawcze",
+          "wiersze": 81,
+          "plik": "data/csv/pzpm_soisd/2026-11/Samochody_dostawcze.csv"
+        },
+        {
+          "arkusz": "Samochody osobowe i dostawcze",
+          "wiersze": 35,
+          "plik": "data/csv/pzpm_soisd/2026-11/Samochody_osobowe_i_dostawcze.csv"
+        }
+      ],
+      "marki_2026-11": {
+        "XPENG": 2,
+        "BYD": 10,
+        "LEAPMOTOR": 2,
+        "MG": 11,
+        "OMODA": 8,
+        "JAECOO": 2,
+        "CHERY": 3,
+        "ZEEKR": 0,
+        "GEELY": 2,
+        "LYNK & CO": 0,
+        "NIO": 0,
+        "POLESTAR": 0,
+        "TESLA": 1
       }
     },
     "cepik": {
@@ -415,7 +416,7 @@
           "http": 200,
           "bajty": 62850,
           "sha256": "acd218070bfedfa0ef1bb6d2dcd2fa28320cfcee9a6be6eecc05607bcc675a05",
-          "pobrano_utc": "2026-11-28T14:19:06Z"
+          "pobrano_utc": "2026-12-05T14:28:51Z"
         }
       ],
       "fragmenty_z_cenami": 1
