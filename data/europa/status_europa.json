@@ -1,11 +1,11 @@
 {
-  "uruchomienie_utc": "2026-12-05T14:28:51Z",
+  "uruchomienie_utc": "2026-12-12T20:51:37Z",
   "wersja_skryptu": "europa-0.2",
   "zrodla": {
     "acea": {
       "GET https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf": {
         "http": 404,
-        "bajty": 100433,
+        "bajty": 101767,
         "content_type": "text/html; charset=UTF-8"
       },
       "GET https://www.acea.auto/files/Press_release_car_registrations_October_2026.pdf": {
@@ -20,7 +20,7 @@
           "http": 200,
           "bajty": 362420,
           "sha256": "96b520fd2a2051f7973bd62dc92e83be99c25133335ea143bf960cecb9c9c70f",
-          "pobrano_utc": "2026-12-05T14:28:52Z"
+          "pobrano_utc": "2026-12-12T20:51:38Z"
         },
         {
           "plik": "data/europa/acea/acea_2026-09.pdf",
@@ -28,7 +28,7 @@
           "http": 200,
           "bajty": 356094,
           "sha256": "da39032b31a6588189b3604dbb7ca92975fe5fd908020720a020242be044f723",
-          "pobrano_utc": "2026-12-05T14:28:53Z"
+          "pobrano_utc": "2026-12-12T20:51:39Z"
         }
       ],
       "tekst_acea_2026-10": {
@@ -64,9 +64,72 @@
         "komunikaty": []
       },
       "GET https://www.kba.de/SharedDocs/Downloads/DE/Statistik/Fahrzeuge/FZ10/fz10_2026_11.xlsx?__blob=publicationFile": {
-        "http": 404,
-        "bajty": 305549,
-        "content_type": "text/html;charset=utf-8"
+        "http": 200,
+        "bajty": 190420,
+        "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;charset=UTF-8"
+      },
+      "pliki": [
+        {
+          "plik": "data/europa/kba/fz10_2026-11.xlsx",
+          "url": "https://www.kba.de/SharedDocs/Downloads/DE/Statistik/Fahrzeuge/FZ10/fz10_2026_11.xlsx?__blob=publicationFile",
+          "http": 200,
+          "bajty": 190420,
+          "sha256": "d7933a396bd36f847890e5d08b68a4eba1976385558a4e337bc1bec0ff4d41dd",
+          "pobrano_utc": "2026-12-12T20:51:42Z"
+        },
+        {
+          "plik": "data/europa/kba/fz10_2026-10.xlsx",
+          "url": "https://www.kba.de/SharedDocs/Downloads/DE/Statistik/Fahrzeuge/FZ10/fz10_2026_10.xlsx?__blob=publicationFile",
+          "http": 200,
+          "bajty": 189631,
+          "sha256": "2c39559bcd928cefb27204e1d20d689da58c3a5c8154bb71856ffdaebcc7bff0",
+          "pobrano_utc": "2026-12-12T20:51:44Z"
+        },
+        {
+          "plik": "data/europa/kba/fz10_2026-09.xlsx",
+          "url": "https://www.kba.de/SharedDocs/Downloads/DE/Statistik/Fahrzeuge/FZ10/fz10_2026_09.xlsx?__blob=publicationFile",
+          "http": 200,
+          "bajty": 187353,
+          "sha256": "bd5eb1f176fcf3d28a93d658a1937d0c97e21a62114b03541d0e51655be6947d",
+          "pobrano_utc": "2026-12-12T20:51:46Z"
+        }
+      ],
+      "arkusze_fz10_2026-11": [
+        {
+          "arkusz": "Deckblatt",
+          "wiersze": 16,
+          "plik": "data/europa/kba/fz10_2026-11/Deckblatt.csv"
+        },
+        {
+          "arkusz": "Impressum",
+          "wiersze": 26,
+          "plik": "data/europa/kba/fz10_2026-11/Impressum.csv"
+        },
+        {
+          "arkusz": "Inhaltsverzeichnis",
+          "wiersze": 28,
+          "plik": "data/europa/kba/fz10_2026-11/Inhaltsverzeichnis.csv"
+        },
+        {
+          "arkusz": "FZ 10.1",
+          "wiersze": 569,
+          "plik": "data/europa/kba/fz10_2026-11/FZ_10_1.csv"
+        }
+      ],
+      "marki_2026-11": {
+        "XPENG": 2,
+        "BYD": 2,
+        "LEAPMOTOR": 2,
+        "MG": 2,
+        "OMODA": 2,
+        "JAECOO": 2,
+        "CHERY": 2,
+        "ZEEKR": 2,
+        "GEELY": 2,
+        "LYNK & CO": 2,
+        "NIO": 2,
+        "POLESTAR": 2,
+        "TESLA": 2
       },
       "GET https://www.kba.de/DE/Statistik/Fahrzeuge/Neuzulassungen/MonatlicheNeuzulassungen/monatl_neuzulassungen_node.html?yearFilter=2026&monthFilter=10_Oktober": {
         "http": 200,
@@ -82,24 +145,6 @@
         "bajty": 189631,
         "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;charset=UTF-8"
       },
-      "pliki": [
-        {
-          "plik": "data/europa/kba/fz10_2026-10.xlsx",
-          "url": "https://www.kba.de/SharedDocs/Downloads/DE/Statistik/Fahrzeuge/FZ10/fz10_2026_10.xlsx?__blob=publicationFile",
-          "http": 200,
-          "bajty": 189631,
-          "sha256": "2c39559bcd928cefb27204e1d20d689da58c3a5c8154bb71856ffdaebcc7bff0",
-          "pobrano_utc": "2026-12-05T14:28:58Z"
-        },
-        {
-          "plik": "data/europa/kba/fz10_2026-09.xlsx",
-          "url": "https://www.kba.de/SharedDocs/Downloads/DE/Statistik/Fahrzeuge/FZ10/fz10_2026_09.xlsx?__blob=publicationFile",
-          "http": 200,
-          "bajty": 187353,
-          "sha256": "bd5eb1f176fcf3d28a93d658a1937d0c97e21a62114b03541d0e51655be6947d",
-          "pobrano_utc": "2026-12-05T14:29:00Z"
-        }
-      ],
       "arkusze_fz10_2026-10": [
         {
           "arkusz": "Deckblatt",

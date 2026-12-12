@@ -1,5 +1,5 @@
 {
- "uruchomienie_utc": "2026-12-05T14:29:00Z",
+ "uruchomienie_utc": "2026-12-12T20:51:46Z",
  "wersja_skryptu": "europa_marki 0.1",
  "kraj": "NL",
  "zrodlo": "RDW Open Data",
@@ -34,8 +34,8 @@
   },
   "2026-10": {
    "okres": "2026-10",
-   "nowe_osobowe": 32705,
-   "bev": 18072,
+   "nowe_osobowe": 32707,
+   "bev": 18073,
    "udzial_bev": 0.5526,
    "bez_rekordu_paliwa": 0,
    "suma_marek_rowna_bev": true,
@@ -45,9 +45,9 @@
   },
   "2026-11": {
    "okres": "2026-11",
-   "nowe_osobowe": 35992,
-   "bev": 20859,
-   "udzial_bev": 0.5795,
+   "nowe_osobowe": 35997,
+   "bev": 20863,
+   "udzial_bev": 0.5796,
    "bez_rekordu_paliwa": 0,
    "suma_marek_rowna_bev": true,
    "marka_nie_wieksza_niz_rynek": true,
@@ -61,8 +61,8 @@
    "okres": "2026-10",
    "offset": 0,
    "http": 200,
-   "bajty": 1271251,
-   "wiersze": 32705
+   "bajty": 1271337,
+   "wiersze": 32707
   },
   {
    "zrodlo": "paliwa",
@@ -75,8 +75,8 @@
    "okres": "2026-11",
    "offset": 0,
    "http": 200,
-   "bajty": 1394018,
-   "wiersze": 35992
+   "bajty": 1394241,
+   "wiersze": 35997
   },
   {
    "zrodlo": "paliwa",
@@ -88,15 +88,15 @@
  "pliki": [
   {
    "plik": "data/europa/rdw_nl_bev_marki_2026-10.csv",
-   "sha256": "c7f8221dfe4b8e49044b0606fb2b1e2fdeb61987f386066b333cd310aad98626"
+   "sha256": "0db4b4d60a15d179bc097736f74934cd80007aabc1e7098fd945bf67a12d8cfe"
   },
   {
    "plik": "data/europa/rdw_nl_bev_marki_2026-11.csv",
-   "sha256": "e0afd78c338b341627a05af9a9c497dc92fd8f3eca1e7dada59b5864dbeadc9c"
+   "sha256": "9a92644f9a100f26b5b27f5bf43b867d2c34655d223592a7cfa0f2dc18c6174f"
   },
   {
    "plik": "data/europa/rdw_nl_bev_marki_ytd_2026.csv",
-   "sha256": "dd0151bb7c4f7ab55fe4412fce8ab8014a3b5f1f484f2fa829e7798c262cd88e"
+   "sha256": "c06fd691cfb2decd2717c95dd3aaabe1f71d5d9ca3e1fbe68fa0f3ef9774dd3d"
   }
  ],
  "ytd": {
@@ -114,7 +114,7 @@
    "2026-10",
    "2026-11"
   ],
-  "bev_razem": 148522,
+  "bev_razem": 148527,
   "top10": [
    "KIA",
    "TESLA",

@@ -1,11 +1,11 @@
 {
-  "uruchomienie_utc": "2026-12-05T14:28:32Z",
+  "uruchomienie_utc": "2026-12-12T20:51:17Z",
   "wersja_skryptu": "0.3",
   "zrodla": {
     "pzpm": {
       "GET https://www1.pzpm.org.pl/pl/Elektromobilnosc/eRejestracje": {
         "http": 200,
-        "bajty": 90094,
+        "bajty": 90622,
         "content_type": "text/html; charset=utf-8"
       },
       "pliki": [
@@ -13,41 +13,41 @@
           "plik": "data/raw/pzpm/indeks_eRejestracje.html",
           "url": "https://www1.pzpm.org.pl/pl/Elektromobilnosc/eRejestracje",
           "http": 200,
-          "bajty": 90094,
-          "sha256": "df625da9998d964d3dc138ffb211a1c80cb865649c02a0fa03cfe44d5aa54b36",
-          "pobrano_utc": "2026-12-05T14:28:34Z"
-        },
-        {
-          "plik": "data/raw/pzpm/2026-09_tabele.xlsx",
-          "url": "https://www1.pzpm.org.pl/pl/content/download/22912/274099/file/PZPM_eRejestracje - tabele 09.2026.xlsx",
-          "http": 200,
-          "bajty": 209359,
-          "sha256": "334394c8cfd7005016268ba26527e893746a1852d24540336418651462964d8a",
-          "pobrano_utc": "2026-12-05T14:28:36Z"
-        },
-        {
-          "plik": "data/raw/pzpm/2026-09_informacja.pdf",
-          "url": "https://www1.pzpm.org.pl/pl/content/download/22911/274083/file/PZPM_eRejestracje - informacja prasowa 09.2026.pdf",
-          "http": 200,
-          "bajty": 242784,
-          "sha256": "f541f04870798c1394e05ef107aa6d854caede89cebdc673b6b15c719bc107c3",
-          "pobrano_utc": "2026-12-05T14:28:37Z"
+          "bajty": 90622,
+          "sha256": "b22020c8056ce4d5b4f123a9ddc85e85035840809ef938f9c5792cf7a1c47a5a",
+          "pobrano_utc": "2026-12-12T20:51:20Z"
         },
         {
           "plik": "data/raw/pzpm/2026-10_tabele.xlsx",
-          "url": "https://www1.pzpm.org.pl/pl/content/download/21894/264478/file/PZPM_eRejestracje - tabele 10.2026.xlsx",
+          "url": "https://www1.pzpm.org.pl/pl/content/download/22971/274575/file/PZPM_eRejestracje - tabele 10.2026.xlsx",
           "http": 200,
           "bajty": 209519,
           "sha256": "b250e1e5507f9fee9b3936550b8a7fa7cfd52c7ab045c3dc235731e4840415f2",
-          "pobrano_utc": "2026-12-05T14:28:38Z"
+          "pobrano_utc": "2026-12-12T20:51:22Z"
         },
         {
           "plik": "data/raw/pzpm/2026-10_informacja.pdf",
-          "url": "https://www1.pzpm.org.pl/pl/content/download/21893/264462/file/PZPM_eRejestracje - informacja prasowa 10_2026.pdf",
+          "url": "https://www1.pzpm.org.pl/pl/content/download/22970/274559/file/PZPM_eRejestracje - informacja prasowa 10_2026.pdf",
           "http": 200,
           "bajty": 243052,
           "sha256": "c98bf7737c46d17834f39e02c74d7cb3c377d74cf69292776671d45b11b397b4",
-          "pobrano_utc": "2026-12-05T14:28:38Z"
+          "pobrano_utc": "2026-12-12T20:51:22Z"
+        },
+        {
+          "plik": "data/raw/pzpm/2026-11_tabele.xlsx",
+          "url": "https://www1.pzpm.org.pl/pl/content/download/21894/264478/file/PZPM_eRejestracje - tabele 11.2026.xlsx",
+          "http": 200,
+          "bajty": 209487,
+          "sha256": "79c953e02371da3a91039c76e2dd9ef0537fb5d46c556de2b68be9aaefea729b",
+          "pobrano_utc": "2026-12-12T20:51:24Z"
+        },
+        {
+          "plik": "data/raw/pzpm/2026-11_informacja.pdf",
+          "url": "https://www1.pzpm.org.pl/pl/content/download/21893/264462/file/PZPM_eRejestracje - informacja prasowa 11_2026.pdf",
+          "http": 200,
+          "bajty": 242521,
+          "sha256": "fcfd85914d41be5f426aab04b4e7608b907ab6ef62d95eefa7370acb6b2d9ed0",
+          "pobrano_utc": "2026-12-12T20:51:24Z"
         }
       ],
       "strony_miesieczne": {
@@ -60,96 +60,25 @@
         "2026-07": "https://www1.pzpm.org.pl/pl/Elektromobilnosc/eRejestracje/LIPIEC-20262",
         "2026-08": "https://www1.pzpm.org.pl/pl/Elektromobilnosc/eRejestracje/SIERPIEN-20262",
         "2026-09": "https://www1.pzpm.org.pl/pl/Elektromobilnosc/eRejestracje/WRZESIEN-20262",
-        "2026-10": "https://www1.pzpm.org.pl/pl/Elektromobilnosc/eRejestracje/PAZDZIERNIK-2026"
+        "2026-10": "https://www1.pzpm.org.pl/pl/Elektromobilnosc/eRejestracje/PAZDZIERNIK-20262",
+        "2026-11": "https://www1.pzpm.org.pl/pl/Elektromobilnosc/eRejestracje/LISTOPAD-2026"
       },
-      "GET https://www1.pzpm.org.pl/pl/Elektromobilnosc/eRejestracje/WRZESIEN-20262": {
+      "GET https://www1.pzpm.org.pl/pl/Elektromobilnosc/eRejestracje/PAZDZIERNIK-20262": {
         "http": 200,
-        "bajty": 89118,
-        "content_type": "text/html; charset=utf-8"
-      },
-      "pliki_2026-09": {
-        "xlsx": [
-          "https://www1.pzpm.org.pl/pl/content/download/22912/274099/file/PZPM_eRejestracje - tabele 09.2026.xlsx"
-        ],
-        "pdf": [
-          "https://www1.pzpm.org.pl/pl/content/download/22910/274075/file/PZPM_eRejestracje - infografika 09.2026.pdf",
-          "https://www1.pzpm.org.pl/pl/content/download/22911/274083/file/PZPM_eRejestracje - informacja prasowa 09.2026.pdf",
-          "https://www1.pzpm.org.pl/pl/content/download/22913/274115/file/PZPM_eRejestracje - infografika 09.2026.pdf"
-        ]
-      },
-      "GET https://www1.pzpm.org.pl/pl/content/download/22912/274099/file/PZPM_eRejestracje - tabele 09.2026.xlsx": {
-        "http": 200,
-        "bajty": 209359,
-        "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
-      },
-      "arkusze_2026-09_tabele": [
-        {
-          "arkusz": "Ogółem",
-          "wiersze": 52,
-          "plik": "data/csv/pzpm/2026-09/Ogółem.csv"
-        },
-        {
-          "arkusz": "Osobowe - rankingi",
-          "wiersze": 88,
-          "plik": "data/csv/pzpm/2026-09/Osobowe_-_rankingi.csv"
-        },
-        {
-          "arkusz": "Dostawcze - rankingi",
-          "wiersze": 42,
-          "plik": "data/csv/pzpm/2026-09/Dostawcze_-_rankingi.csv"
-        },
-        {
-          "arkusz": "Jednoślady - rankingi",
-          "wiersze": 33,
-          "plik": "data/csv/pzpm/2026-09/Jednoślady_-_rankingi.csv"
-        },
-        {
-          "arkusz": "Paliwa_Samochody osobowe",
-          "wiersze": 20,
-          "plik": "data/csv/pzpm/2026-09/Paliwa_Samochody_osobowe.csv"
-        },
-        {
-          "arkusz": "Samochody osobowe INDYW",
-          "wiersze": 74,
-          "plik": "data/csv/pzpm/2026-09/Samochody_osobowe_INDYW.csv"
-        },
-        {
-          "arkusz": "Samochody osobowe REGON",
-          "wiersze": 73,
-          "plik": "data/csv/pzpm/2026-09/Samochody_osobowe_REGON.csv"
-        },
-        {
-          "arkusz": "Samochody dostawcze",
-          "wiersze": 65,
-          "plik": "data/csv/pzpm/2026-09/Samochody_dostawcze.csv"
-        },
-        {
-          "arkusz": "Samochody osobowe i dostawcze",
-          "wiersze": 35,
-          "plik": "data/csv/pzpm/2026-09/Samochody_osobowe_i_dostawcze.csv"
-        }
-      ],
-      "GET https://www1.pzpm.org.pl/pl/content/download/22911/274083/file/PZPM_eRejestracje - informacja prasowa 09.2026.pdf": {
-        "http": 200,
-        "bajty": 242784,
-        "content_type": "application/pdf"
-      },
-      "GET https://www1.pzpm.org.pl/pl/Elektromobilnosc/eRejestracje/PAZDZIERNIK-2026": {
-        "http": 200,
-        "bajty": 90094,
+        "bajty": 90456,
         "content_type": "text/html; charset=utf-8"
       },
       "pliki_2026-10": {
         "xlsx": [
-          "https://www1.pzpm.org.pl/pl/content/download/21894/264478/file/PZPM_eRejestracje - tabele 10.2026.xlsx"
+          "https://www1.pzpm.org.pl/pl/content/download/22971/274575/file/PZPM_eRejestracje - tabele 10.2026.xlsx"
         ],
         "pdf": [
-          "https://www1.pzpm.org.pl/pl/content/download/21892/264454/file/PZPM_eRejestracje - infografika 10.2026.pdf",
-          "https://www1.pzpm.org.pl/pl/content/download/21893/264462/file/PZPM_eRejestracje - informacja prasowa 10_2026.pdf",
-          "https://www1.pzpm.org.pl/pl/content/download/21895/264494/file/PZPM_eRejestracje - infografika 10.2026.pdf"
+          "https://www1.pzpm.org.pl/pl/content/download/22969/274551/file/PZPM_eRejestracje - infografika 10.2026.pdf",
+          "https://www1.pzpm.org.pl/pl/content/download/22970/274559/file/PZPM_eRejestracje - informacja prasowa 10_2026.pdf",
+          "https://www1.pzpm.org.pl/pl/content/download/22972/274591/file/PZPM_eRejestracje - infografika 10.2026.pdf"
         ]
       },
-      "GET https://www1.pzpm.org.pl/pl/content/download/21894/264478/file/PZPM_eRejestracje - tabele 10.2026.xlsx": {
+      "GET https://www1.pzpm.org.pl/pl/content/download/22971/274575/file/PZPM_eRejestracje - tabele 10.2026.xlsx": {
         "http": 200,
         "bajty": 209519,
         "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
@@ -201,19 +130,82 @@
           "plik": "data/csv/pzpm/2026-10/Samochody_osobowe_i_dostawcze.csv"
         }
       ],
-      "GET https://www1.pzpm.org.pl/pl/content/download/21893/264462/file/PZPM_eRejestracje - informacja prasowa 10_2026.pdf": {
+      "GET https://www1.pzpm.org.pl/pl/content/download/22970/274559/file/PZPM_eRejestracje - informacja prasowa 10_2026.pdf": {
         "http": 200,
         "bajty": 243052,
         "content_type": "application/pdf"
       },
-      "kontrola_2026-09": {
-        "okres_rankingu": "Rok narastająco Styczeń - Sierpień",
-        "razem_bev_ranking": 24404.0,
-        "miesiac_opis": "Wrzesień 2026",
-        "ytd_opis": "Styczeń-Wrzesień 2026",
-        "elektryczne_ytd_ogolem": 24404.0,
-        "elektryczne_miesiac_ogolem": 3478.0,
-        "zgodnosc_sum": true
+      "GET https://www1.pzpm.org.pl/pl/Elektromobilnosc/eRejestracje/LISTOPAD-2026": {
+        "http": 200,
+        "bajty": 90622,
+        "content_type": "text/html; charset=utf-8"
+      },
+      "pliki_2026-11": {
+        "xlsx": [
+          "https://www1.pzpm.org.pl/pl/content/download/21894/264478/file/PZPM_eRejestracje - tabele 11.2026.xlsx"
+        ],
+        "pdf": [
+          "https://www1.pzpm.org.pl/pl/content/download/21892/264454/file/PZPM_eRejestracje - infografika 11.2026.pdf",
+          "https://www1.pzpm.org.pl/pl/content/download/21893/264462/file/PZPM_eRejestracje - informacja prasowa 11_2026.pdf",
+          "https://www1.pzpm.org.pl/pl/content/download/21895/264494/file/PZPM_eRejestracje - infografika 11.2026.pdf"
+        ]
+      },
+      "GET https://www1.pzpm.org.pl/pl/content/download/21894/264478/file/PZPM_eRejestracje - tabele 11.2026.xlsx": {
+        "http": 200,
+        "bajty": 209487,
+        "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      },
+      "arkusze_2026-11_tabele": [
+        {
+          "arkusz": "Ogółem",
+          "wiersze": 52,
+          "plik": "data/csv/pzpm/2026-11/Ogółem.csv"
+        },
+        {
+          "arkusz": "Osobowe - rankingi",
+          "wiersze": 88,
+          "plik": "data/csv/pzpm/2026-11/Osobowe_-_rankingi.csv"
+        },
+        {
+          "arkusz": "Dostawcze - rankingi",
+          "wiersze": 42,
+          "plik": "data/csv/pzpm/2026-11/Dostawcze_-_rankingi.csv"
+        },
+        {
+          "arkusz": "Jednoślady - rankingi",
+          "wiersze": 33,
+          "plik": "data/csv/pzpm/2026-11/Jednoślady_-_rankingi.csv"
+        },
+        {
+          "arkusz": "Paliwa_Samochody osobowe",
+          "wiersze": 20,
+          "plik": "data/csv/pzpm/2026-11/Paliwa_Samochody_osobowe.csv"
+        },
+        {
+          "arkusz": "Samochody osobowe INDYW",
+          "wiersze": 74,
+          "plik": "data/csv/pzpm/2026-11/Samochody_osobowe_INDYW.csv"
+        },
+        {
+          "arkusz": "Samochody osobowe REGON",
+          "wiersze": 73,
+          "plik": "data/csv/pzpm/2026-11/Samochody_osobowe_REGON.csv"
+        },
+        {
+          "arkusz": "Samochody dostawcze",
+          "wiersze": 65,
+          "plik": "data/csv/pzpm/2026-11/Samochody_dostawcze.csv"
+        },
+        {
+          "arkusz": "Samochody osobowe i dostawcze",
+          "wiersze": 35,
+          "plik": "data/csv/pzpm/2026-11/Samochody_osobowe_i_dostawcze.csv"
+        }
+      ],
+      "GET https://www1.pzpm.org.pl/pl/content/download/21893/264462/file/PZPM_eRejestracje - informacja prasowa 11_2026.pdf": {
+        "http": 200,
+        "bajty": 242521,
+        "content_type": "application/pdf"
       },
       "kontrola_2026-10": {
         "okres_rankingu": "Rok narastająco Styczeń - Październik",
@@ -224,26 +216,35 @@
         "elektryczne_miesiac_ogolem": 3443.0,
         "zgodnosc_sum": true
       },
+      "kontrola_2026-11": {
+        "okres_rankingu": "Rok narastająco Styczeń - Listopad",
+        "razem_bev_ranking": 31040.0,
+        "miesiac_opis": "Listopad 2026",
+        "ytd_opis": "Styczeń-Listopad 2026",
+        "elektryczne_ytd_ogolem": 31040.0,
+        "elektryczne_miesiac_ogolem": 3193.0,
+        "zgodnosc_sum": true
+      },
       "miesiac_z_roznicy": {
-        "okres": "2026-10",
-        "baza": "2026-09",
-        "razem_wyliczony": 3443.0
+        "okres": "2026-11",
+        "baza": "2026-10",
+        "razem_wyliczony": 3193.0
       }
     },
     "pzpm_soisd": {
       "GET https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE": {
         "http": 200,
-        "bajty": 91366,
+        "bajty": 91524,
         "content_type": "text/html; charset=utf-8"
       },
       "GET https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2025": {
         "http": 200,
-        "bajty": 91366,
+        "bajty": 91524,
         "content_type": "text/html; charset=utf-8"
       },
       "GET https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2026": {
         "http": 200,
-        "bajty": 91366,
+        "bajty": 91524,
         "content_type": "text/html; charset=utf-8"
       },
       "strony_miesieczne": {
@@ -261,7 +262,7 @@
       },
       "GET https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2026/Pazdziernik-2026r": {
         "http": 200,
-        "bajty": 91338,
+        "bajty": 91496,
         "content_type": "text/html; charset=utf-8"
       },
       "pliki_2026-10": [
@@ -279,7 +280,7 @@
           "http": 200,
           "bajty": 92762,
           "sha256": "7f9a943fff41ea5556a0e5d8f4db25b759e35a611514c114ea6f5ce4f77c4e8f",
-          "pobrano_utc": "2026-12-05T14:28:48Z"
+          "pobrano_utc": "2026-12-12T20:51:34Z"
         },
         {
           "plik": "data/raw/pzpm_soisd/2026-11_SOiSD.xlsx",
@@ -287,7 +288,7 @@
           "http": 200,
           "bajty": 92739,
           "sha256": "81bdb387beef8342e0bac538a8310604c20a0f22d3493982191a8bd6b7ce03a4",
-          "pobrano_utc": "2026-12-05T14:28:49Z"
+          "pobrano_utc": "2026-12-12T20:51:35Z"
         }
       ],
       "arkusze_2026-10_SOiSD": [
@@ -339,7 +340,7 @@
       },
       "GET https://www1.pzpm.org.pl/pl/Rynek-motoryzacyjny/Rejestracje-Pojazdow/OSOBOWE-i-DOSTAWCZE/Rok-2026/Listopad-2026r": {
         "http": 200,
-        "bajty": 91366,
+        "bajty": 91524,
         "content_type": "text/html; charset=utf-8"
       },
       "pliki_2026-11": [
@@ -416,7 +417,7 @@
           "http": 200,
           "bajty": 62850,
           "sha256": "acd218070bfedfa0ef1bb6d2dcd2fa28320cfcee9a6be6eecc05607bcc675a05",
-          "pobrano_utc": "2026-12-05T14:28:51Z"
+          "pobrano_utc": "2026-12-12T20:51:37Z"
         }
       ],
       "fragmenty_z_cenami": 1
